@@ -2,10 +2,7 @@
 #include<stdlib.h>
 #include<string.h>
 
-// ============================================================================
 // STRUCTURE DEFINITIONS
-// ============================================================================
-
 // Struct to store details of a processed line from the source code file
 typedef struct{
 	int lineno;         // The actual line number in the source file
@@ -14,7 +11,7 @@ typedef struct{
 }fileline;
 
 // ============================================================================
-// FUNCTION PROTOTYPES
+// FUNCTION INITIALIZATION
 // ============================================================================
 
 // Core file processing and analysis routines
@@ -127,9 +124,7 @@ int main(){
 	return 0;
 }
 
-// ============================================================================
 // CORE PROCESSING ROUINES DEFINITIONS
-// ============================================================================
 void print(fileline str[], int len, char input_filename[]){
 	FILE * flineout; 
 	int i;
@@ -355,9 +350,7 @@ void varcount(fileline arr[], int len, FILE *fout){
 	fprintf(fout, "Memory int: %d BYTES\nMemory Char: %d BYTES\nMemory long integer: %d BYTES\nMemory Double: %d BYTES\nMemory float: %d BYTES\nMemory short integer: %d BYTES\n", memory[0], memory[1], memory[2], memory[3], memory[4], memory[5]);
 }
 
-// ============================================================================
 // STRUCTURAL SYNTAX MATCH CHECKERS
-// ============================================================================
 int printcheck(char arr[], int size){
 	int pcount = 0, ccount = 0, icount = 0, f = 0;
 	for(int i = 0; i < size; i++){
